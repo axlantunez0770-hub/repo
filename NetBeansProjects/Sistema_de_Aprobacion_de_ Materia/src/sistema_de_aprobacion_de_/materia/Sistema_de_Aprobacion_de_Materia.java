@@ -17,17 +17,21 @@ public class Sistema_de_Aprobacion_de_Materia {
      */
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
+        String nom_estudiante = "a";
+        double examen_1 = 0;
+        double examen_2 = 0;
+        double promedio = 0;
         
         System.out.print("Ingrese el nombre del estudiante: ");
-        String nom_estudiante = teclado.nextLine();
+        nom_estudiante = teclado.nextLine();
 
-        System.out.print("Ingrese la calificacion del primer parcial: ");
-        double parcial_l = teclado.nextDouble();
+        System.out.print("Ingrese la calificacion del primer examen: ");
+        examen_1 = teclado.nextDouble();
 
-        System.out.print("Ingrese la calificacion del segundo parcial: ");
-        double parcial_2 = teclado.nextDouble();
+        System.out.print("Ingrese la calificacion del segundo examen: ");
+        examen_2 = teclado.nextDouble();
 
-        double promedio = (parcial_l + parcial_2) / 2.0;
+        promedio = (examen_1 + examen_2) / 2.0;
         
         System.out.println("\nResultados para " + nom_estudiante);
         System.out.println("Promedio final: " + promedio);
